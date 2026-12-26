@@ -1,4 +1,4 @@
-/* 26GE005 - Project 15. A topic quiz with a second try for missed answers. */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
